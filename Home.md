@@ -3,7 +3,7 @@ JANNIE LUNG
 
 EXPERIENCE
 
-Head of Strategy & Product Development, Caravan app, 2017 — current
+Strategy & Product Development Lead, Caravan app, 2017 — current
 Chicago, IL
 • Own all stages of the product life cycle, applying Agile software
 development methodologies.
